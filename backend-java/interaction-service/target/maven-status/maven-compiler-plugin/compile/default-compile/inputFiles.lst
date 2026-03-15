@@ -1,0 +1,11 @@
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/service/MessageService.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/dto/NotificationRequest.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/controller/NotificationController.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/repository/MessageRepository.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/repository/NotificationRepository.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/InteractionServiceApplication.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/model/Notification.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/controller/MessageController.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/model/Message.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/dto/MessageRequest.java
+/app/backend-java/interaction-service/src/main/java/com/doconnect/interactionservice/service/NotificationService.java

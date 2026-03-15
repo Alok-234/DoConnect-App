@@ -1,0 +1,12 @@
+com/doconnect/interactionservice/controller/MessageController.class
+com/doconnect/interactionservice/model/Notification.class
+com/doconnect/interactionservice/dto/MessageRequest.class
+com/doconnect/interactionservice/service/NotificationService.class
+com/doconnect/interactionservice/model/Notification$Type.class
+com/doconnect/interactionservice/InteractionServiceApplication.class
+com/doconnect/interactionservice/dto/NotificationRequest.class
+com/doconnect/interactionservice/controller/NotificationController.class
+com/doconnect/interactionservice/service/MessageService.class
+com/doconnect/interactionservice/repository/NotificationRepository.class
+com/doconnect/interactionservice/model/Message.class
+com/doconnect/interactionservice/repository/MessageRepository.class
