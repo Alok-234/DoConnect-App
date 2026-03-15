@@ -1,0 +1,14 @@
+com/doconnect/authservice/dto/AuthResponse.class
+com/doconnect/authservice/model/User$Role.class
+com/doconnect/authservice/dto/UserResponse.class
+com/doconnect/authservice/model/User.class
+com/doconnect/authservice/config/SecurityConfig.class
+com/doconnect/authservice/dto/LoginRequest.class
+com/doconnect/authservice/dto/RegisterRequest.class
+com/doconnect/authservice/service/AuthService.class
+com/doconnect/authservice/repository/UserRepository.class
+com/doconnect/authservice/security/JwtAuthenticationFilter.class
+com/doconnect/authservice/security/JwtTokenProvider.class
+com/doconnect/authservice/AuthServiceApplication.class
+com/doconnect/authservice/controller/AuthController.class
+com/doconnect/authservice/security/CustomUserDetailsService.class

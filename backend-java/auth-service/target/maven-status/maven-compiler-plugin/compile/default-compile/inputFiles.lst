@@ -1,0 +1,13 @@
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/security/CustomUserDetailsService.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/repository/UserRepository.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/config/SecurityConfig.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/controller/AuthController.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/security/JwtAuthenticationFilter.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/dto/UserResponse.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/service/AuthService.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/dto/AuthResponse.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/AuthServiceApplication.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/dto/RegisterRequest.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/model/User.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/security/JwtTokenProvider.java
+/app/backend-java/auth-service/src/main/java/com/doconnect/authservice/dto/LoginRequest.java
